@@ -8,14 +8,13 @@ export type Service = {
 }
 
 export const siteImages = {
-  hero:
-    "https://images.pexels.com/photos/18369835/pexels-photo-18369835.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  hero: "/images/hero-painters.jpg",
   aboutFacility:
     "https://images.pexels.com/photos/4483610/pexels-photo-4483610.jpeg?auto=compress&cs=tinysrgb&w=1600",
   process:
     "https://images.pexels.com/photos/36184230/pexels-photo-36184230.jpeg?auto=compress&cs=tinysrgb&w=1200",
   ctaBackground:
-    "https://images.pexels.com/photos/30589158/pexels-photo-30589158.jpeg?auto=compress&cs=tinysrgb&w=1600",
+    "https://images.pexels.com/photos/7218029/pexels-photo-7218029.jpeg?auto=compress&cs=tinysrgb&w=1600",
 } as const
 
 export const company = {
@@ -39,8 +38,7 @@ export const services: Service[] = [
       "High-quality paint systems for commercial and institutional buildings — walls, ceilings, trims, and facades.",
     body:
       "ATC applies interior and exterior paint coatings for a wide range of commercial and institutional clients across Ontario. We work with leading manufacturers to source the right product for every substrate and environment, ensuring lasting adhesion, colour consistency, and extended warranties on all work.",
-    image:
-      "https://images.pexels.com/photos/18369835/pexels-photo-18369835.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    image: "/images/interior-paint.jpg",
     slug: "paint-coatings",
     tag: "Commercial Painting",
   },
